@@ -9,7 +9,7 @@ export type CourseInfoDataType = {
 
 export const CourseInfoData: CourseInfoDataType = {
   "metadata": {
-    "generated": "2026-10-25T02:25:30.414Z"
+    "generated": "2026-11-08T03:30:22.417Z"
   },
   "courses": [
     {
